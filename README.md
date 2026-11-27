@@ -1,5 +1,9 @@
 # TiS₂ Contact Heterostructure Study for a 3C/4H-SiC Tri-Gate HEMT
 
+> This work may be submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
+>
+> **Please note.** The figures and results on this page are the author's own and are shown here for information. Do not copy, adapt or redistribute any part of this page without the author's written permission.
+
 This project asks two device-design questions. How much does a tri-gate improve electrostatic control in a short-channel 3C/4H-SiC HEMT? How sensitive is the resulting device to source and drain contact resistance, and what would it take to evaluate TiS₂ as a contact interlayer?
 
 A planar Sentaurus model fitted to published n-channel HEMT measurements provides the transport baseline. The 250 nm planar and tri-gate MIS variants share the same material model and nominal contact resistance. The follow-on TiS₂ work consists of a separate monolayer parameter file and HEMT decks that vary lumped contact resistance. An explicit TiS₂/SiC interface is proposed below.
